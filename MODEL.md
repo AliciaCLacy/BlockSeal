@@ -10,8 +10,8 @@ Innovation percentage declaration (Alicia C. Lacy, November 10, 2026): 80% human
 - **Model name on record:** alicia-c-lacy/blockseal
 - **Ollama account:** notableradio (notableradio@icloud.com) — on Ollama it publishes under her account namespace as **notableradio/blockseal**
 - **Base model:** glm-5.3-flash — the model her Ollama account verifiably runs (first real reply received December 8, 2026, through the secure connector)
-- **Source package:** `~/workspace/maat-build/packages/blockseal/` (PACKAGE.md, December 8, 2026) — GitHub repository AliciaCLacy/BlockSeal, 5 files packaged, 4 commits (first 2025-10-12, last 2026-03-11)
-- **Definition file:** `Modelfile`, beside this card, in `~/workspace/maat-build/models/blockseal/`
+- **Source package:** (PACKAGE.md, December 8, 2026) — GitHub repository AliciaCLacy/BlockSeal, 5 files packaged, 4 commits (first 2025-10-12, last 2026-03-11)
+- **Definition file:** `Modelfile`, beside this card
 
 ## What the model carries
 
